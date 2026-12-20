@@ -167,3 +167,8 @@ This project demonstrates:
 - Node.js environment configuration
 
 **Happy questing! Level up your productivity with TasQuest! ⚔️**
+
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
